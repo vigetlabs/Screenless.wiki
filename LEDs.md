@@ -1,25 +1,13 @@
-# API:
-### LED
+## SETUP
 
-Before Setup/Loop:
+Before setup()
 `OBLED ibleds;`
 
-In Setup:
+Inside setup()
 `ibleds.initialize();`
 
-#### Breath
-`createBreath(int cycleLength, int duration, uint32_t sColor, uint32_t fColor, uint32_t fadeToColor)`
-
-cycleLength: int  
-duration: int  
-startColor: uint32_t color hex  
-finishColor: uint32_t color hex  
-fadeToColor: uint32_t color hex  
-
-Example:
-`ibleds.createBreath(500,4000,VORANGE,VBLUE);`
-
-####Fade
+## Fade
+Fades from one color to another color.
 
 `createFade(duration, startColor, finishColor)`
 
@@ -30,7 +18,24 @@ finishColor: uint32_t color hex
 Example:
 'ibleds.createFade(duration, VORANGE, VBLUE)'
 
-####Runner
+
+## Breath
+Repeatedly fades between two colors before fading to a final color.
+
+`createBreath(int cycleLength, int duration, uint32_t sColor, uint32_t fColor, uint32_t fadeToColor)`
+
+cycleLength: int  //should divide evenly into duration  
+duration: int  
+startColor: uint32_t color hex  
+finishColor: uint32_t color hex  
+fadeToColor: uint32_t color hex  
+
+Example:
+`ibleds.createBreath(500,4000,VORANGE,VBLUE);`
+
+## Runner
+Sends a single LED around the perimeter in either direction.
+
 `ibleds.createRunner(color, speed, duration, taillength, direction)`
 
 color: uint32_t color hex  
@@ -42,14 +47,16 @@ direction: bool
 Example:
 `ibleds.createRunner(GREEN,800,1000*60*2,0,CLOCKWISE);`
 
-####Quad
+## Quad
+Splits the LEDs into controllable quadrants with one blank LED separating each.
+
 `ibleds.createQuad(array, breath, pace)`
 
 1. array: int array[4]
 2. breath: bool  
 3. pace: int
 
-The display is split into quadrents with one blank LED separating each. You control the color of each quadrant by passing creatQuad() an int array with four elements. Each element can have one of these values:  
+Set the color of each quadrant by passing createQuad() an int array with four elements. Each element should have one of these values:  
 0 = BLANK, 1 = GREEN, 2 = RED, 3 = YELLOW, 4 = RED_BLUE  
 Rotating the quad is handled within the `createQuad` method.
 
