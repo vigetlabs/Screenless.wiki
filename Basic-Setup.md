@@ -1,1 +1,4 @@
-How to set it up
+## Basic Setup
+
+- Particle Dev
+- determine/show state
