@@ -58,3 +58,11 @@ Make two solder connections on the LED side of the board. Finally, attached the 
 Any USB cable worth its salt will have extra wires (these are the data lines). They are not needed. Tape the wire ends and glue them so they are out of the way. Next, glue the USB cable to the PCB to prevent it from wiggling around.
 
 ## 4. Assembly
+
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Assembly_top_usb.jpg]]
+
+Bring the PCB and top together by firmly pressing the PCB into the top. It should press in relatively easy, but will take some work to get out. Be certain everything is fitting at this point and the orientation of components are correct. You don’t want to go backwards now.
+
+[gif of thing clicking]
+
+Give it a few glorious clicks -- you’re done!
