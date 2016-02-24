@@ -12,20 +12,23 @@ Inside setup()
 ## Click
 Checks for a button press
 
-`wasHeld(int button)`
+`wasReleased(int button)`
 
 Example:
 
     ibbutton.wasReleased(0)
 
 ## Hold
+Checks for a button hold
+
+`wasHeld(int button)`
 
 Example:
 
-    wasHeld(int button)
+    ibbutton.wasHeld(0)
 
 ## Click Sequence
-Check the most recent 'click' buffer for a click sequence.
+Check the 'click' *buffer* for a click sequence.
 
 `hasSequence(sequence)`
 
