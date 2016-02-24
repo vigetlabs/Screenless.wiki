@@ -1,4 +1,4 @@
-## Setup
+## BUTTON SETUP
 
 Before setup()
 
