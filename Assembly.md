@@ -1,4 +1,4 @@
-#Assembly
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Screenless_components_lego.jpg]]
 
 Screenless is a relatively simple electronics and 3D printing project. The Particle Internet Button serves as the backbone, while a 3D printed envelope keeps everything safe. In addition, Shapeways provides on-demand 3D printing for those without a 3D printer.
 
@@ -15,7 +15,46 @@ This tutorial assumes you have already followed [Particle’s instructions](http
 
 ## 1. 3D print base and  top
 
-[img]
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/CAD_bottom.jpg]]
 
 Print the base part with ABS plastic and a “normal” resolution print profile. This part has three chamfered screw hole options for mounting to a wall or similar. Use one of the u-shaped gaps to route the USB wire away from the device, or possibly into a wall (don’t be a hero, hire the office electrician).
 
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/CAD_side.jpg]]
+
+Finding translucent plastic might be difficult. We recommend the clear t-glase material and a “fine” resolution print profile. The top part includes a gap for the USB wire to pass through. Additionally, two notches help secure the part to the PCB. 
+
+## 2. Test fit
+
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Assembly_pcb_bottom.jpg]]
+
+A snug fit is desirable between the buttons and base part. Adjust the [bottom 3D model](https://s3.amazonaws.com/vigesharing-is-vigecaring/jsinichko/4109untig.jpg) as necessary with Fusion 360 or your slicer utility. In Fusion 360 you can adjust the “[ButtonGripGap](https://s3.amazonaws.com/vigesharing-is-vigecaring/jsinichko/0609ub7qw.jpg)” user parameter.
+
+[GIF OF ASSEMBLY]
+
+Test fit with all four buttons. All four buttons should be very easy to click. When the base is over/undersized the buttons may be slightly tweaked and difficult to click. All 3D printers are unique and introduce their own variances. Simply adjust as needed and try again.
+
+[PHOTO OF TOP testing fit]
+
+Now test fit the top to the base. Adjust the [top 3D model](https://s3.amazonaws.com/vigesharing-is-vigecaring/jsinichko/5809n0m2x.jpg) as needed with Fusion 360 or your slicer utility. Fusion 360 user parameter: “TopGapPCB”
+
+## 3. Power
+
+Unfortunately the Internet Button has 11 permanently connected LEDs. This means the string of LEDs will constantly draw a current. This would significantly limit the life of a battery-powered-device, so instead we go with the wired approach. 
+
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/USB_1.jpg]]
+
+Remove the end of a USB cable. Strip the red (5v) and black (negative) wires. The wires inside a USB cable vary in color. Use a multimeter to verify voltages.
+
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Solder_1.jpg]]
+
+Insert wires on the button side of the board so they emerge on the LED side of the board. Bend the wires off to the side.
+
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Solder_2.jpg]]
+
+Make two solder connections on the LED side of the board. Finally, attached the Photon. Be careful that your solder connections do not touch the Photon. Plug everything in and ensure the Photon connects to the internet.
+
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/USB_2.jpg]]
+
+Any USB cable worth its salt will have extra wires (these are the data lines). They are not needed. Tape the wire ends and glue them so they are out of the way. Next, glue the USB cable to the PCB to prevent it from wiggling around.
+
+## 4. Assembly
