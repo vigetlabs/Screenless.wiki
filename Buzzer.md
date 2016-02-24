@@ -22,7 +22,7 @@ Create a song with the buzzer
 
 `createSong(String song)`
 
-Structure your songs by separating notes from their length with a comma.
+Structure your songs by separating notes and note lengths (4, or 8th notes) with a comma.
 
 Example:
 
