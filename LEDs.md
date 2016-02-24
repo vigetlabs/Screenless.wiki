@@ -1,12 +1,21 @@
-## SETUP
+## LED SETUP
 
 Before setup()
 
+    #include "SLLED.h"
     OBLED ibleds;
 
 Inside setup()
 
     ibleds.initialize();
+
+Inside determineState()
+
+    ibleds.updateState();
+
+Inside displayState()
+
+    ibleds.show();
 
 ## Fade
 Fades from one color to another color.
