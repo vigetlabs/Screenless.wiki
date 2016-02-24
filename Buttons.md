@@ -9,6 +9,10 @@ Inside setup()
 
     ibbutton.initialize();
 
+Inside determineState()
+
+    ibbutton.updateState();
+
 ## Click
 Checks for a button press
 
