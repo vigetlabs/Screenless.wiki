@@ -20,7 +20,7 @@ finishColor: uint32_t color hex
 
 Example:
 
-    ibleds.createFade(duration, VORANGE, VBLUE)
+    ibleds.createFade(duration,0x3e96b7,0xe3773e)
 
 ## Breath
 Repeatedly fades between two colors before fading to a final color.
@@ -35,7 +35,7 @@ fadeToColor: uint32_t color hex
 
 Example:
 
-    ibleds.createBreath(500,4000,VORANGE,VBLUE);
+    ibleds.createBreath(500,4000,0x3e96b7,0xe3773e);
 
 ## Runner
 Sends a single LED around the perimeter in either direction.
@@ -50,7 +50,7 @@ direction: bool
 
 Example:
 
-    ibleds.createRunner(GREEN,800,1000*60*2,0,CLOCKWISE);
+    ibleds.createRunner(0x3e96b7,800,1000*60*2,0,CLOCKWISE);
 
 ## Quad
 Splits the LEDs into controllable quadrants with one blank LED separating each.
