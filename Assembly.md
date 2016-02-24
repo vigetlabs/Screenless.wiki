@@ -17,11 +17,11 @@ This tutorial assumes you have already followed [Particle’s instructions](http
 
 [[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/CAD_bottom.jpg]]
 
-Print the base part with ABS plastic and a “normal” resolution print profile. This part has three chamfered screw hole options for mounting to a wall or similar. Use one of the u-shaped gaps to route the USB wire away from the device, or possibly into a wall (don’t be a hero, hire the office electrician).
+Print the base part with [ABS plastic](https://www.lulzbot.com/store/filament/abs) and a “normal” resolution print profile. This part has three chamfered screw hole options for mounting to a wall or similar. Use one of the u-shaped gaps to route the USB wire away from the device, or possibly into a wall (don’t be a hero, hire the office electrician).
 
 [[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/CAD_side.jpg]]
 
-Finding translucent plastic might be difficult. We recommend the clear t-glase material and a “fine” resolution print profile. The top part includes a gap for the USB wire to pass through. Additionally, two notches help secure the part to the PCB. 
+Finding translucent plastic might be difficult. We recommend the clear [t-glase material](https://www.lulzbot.com/store/filament/t-glase) and a “fine” resolution print profile. The top part includes a gap for the USB wire to pass through. Additionally, two notches help secure the part to the PCB. 
 
 ## 2. Test fit
 
