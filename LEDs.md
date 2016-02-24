@@ -3,7 +3,7 @@
 Before setup()
 
     #include "SLLED.h"
-    `SLLED ibleds;`
+    SLLED ibleds;
 
 Inside setup()
 
@@ -21,7 +21,6 @@ finishColor: uint32_t color hex
 Example:
 
     ibleds.createFade(duration, VORANGE, VBLUE)
-
 
 ## Breath
 Repeatedly fades between two colors before fading to a final color.
