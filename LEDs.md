@@ -54,21 +54,19 @@ Sends a single LED around the perimeter in either direction.
 color: uint32_t color hex  
 speed: int  
 duration: int  
-taillength: int  
 direction: bool  
 
 Example:
 
-    ibleds.createRunner(0x3e96b7,800,1000*60*2,0,CLOCKWISE);
+    ibleds.createRunner(0x3e96b7,800,1000*60*2,CLOCKWISE);
 
 ## Quad
 Splits the LEDs into controllable quadrants with one blank LED separating each.
 
 `createQuad(int data[4], int pace)`
 
-1. array: int array[4]
-2. breath: bool  
-3. pace: int
+1. array: int array[4] 
+2. pace: int
 
 Set the color of each quadrant by passing createQuad() an int array with four elements. Each element should have one of these values:  
 0 = BLANK, 1 = GREEN, 2 = RED, 3 = YELLOW, 4 = RED_BLUE  
@@ -77,4 +75,4 @@ Rotating the quad is handled within the `createQuad` method.
 Example:  
 
     int newReservationQuad[] {1,1,0,0};
-    ibleds.createQuad(newReservationQuad,false,6000);
+    ibleds.createQuad(newReservationQuad,6000);
