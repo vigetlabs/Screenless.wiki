@@ -7,7 +7,7 @@ Before setup()
 
 Inside setup()
 
-    `ibleds.initialize();`
+    ibleds.initialize();
 
 ## Fade
 Fades from one color to another color.
