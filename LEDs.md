@@ -2,8 +2,7 @@
 
 Before setup()
 
-    #include "SLLED.h"
-    SLLED ibleds;
+    OBLED ibleds;
 
 Inside setup()
 
@@ -12,7 +11,7 @@ Inside setup()
 ## Fade
 Fades from one color to another color.
 
-`createFade(duration, startColor, finishColor)`
+`createFade(int duration, uint32_t sColor, uint32_t fColor)`
 
 duration: int  
 startColor: uint32_t color hex  
@@ -20,7 +19,8 @@ finishColor: uint32_t color hex
 
 Example:
 
-    ibleds.createFade(duration,0x3e96b7,0xe3773e)
+    ibleds.createFade(duration, VORANGE, VBLUE)
+
 
 ## Breath
 Repeatedly fades between two colors before fading to a final color.
@@ -35,12 +35,12 @@ fadeToColor: uint32_t color hex
 
 Example:
 
-    ibleds.createBreath(500,4000,0x3e96b7,0xe3773e);
+    ibleds.createBreath(500,4000,VORANGE,VBLUE);
 
 ## Runner
 Sends a single LED around the perimeter in either direction.
 
-`ibleds.createRunner(color, speed, duration, taillength, direction)`
+`createRunner(uint32_t color, int speed, int duration, bool direction)`
 
 color: uint32_t color hex  
 speed: int  
@@ -50,12 +50,12 @@ direction: bool
 
 Example:
 
-    ibleds.createRunner(0x3e96b7,800,1000*60*2,0,CLOCKWISE);
+    ibleds.createRunner(GREEN,800,1000*60*2,0,CLOCKWISE);
 
 ## Quad
 Splits the LEDs into controllable quadrants with one blank LED separating each.
 
-`ibleds.createQuad(array, breath, pace)`
+`createQuad(int data[4], int pace)`
 
 1. array: int array[4]
 2. breath: bool  
