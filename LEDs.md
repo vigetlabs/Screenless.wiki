@@ -1,10 +1,12 @@
 ## SETUP
 
 Before setup()
-`OBLED ibleds;`
+
+    `OBLED ibleds;`
 
 Inside setup()
-`ibleds.initialize();`
+
+    `ibleds.initialize();`
 
 ## Fade
 Fades from one color to another color.
@@ -16,7 +18,8 @@ startColor: uint32_t color hex
 finishColor: uint32_t color hex  
 
 Example:
-'ibleds.createFade(duration, VORANGE, VBLUE)'
+
+    ibleds.createFade(duration, VORANGE, VBLUE)
 
 
 ## Breath
@@ -31,7 +34,8 @@ finishColor: uint32_t color hex
 fadeToColor: uint32_t color hex  
 
 Example:
-`ibleds.createBreath(500,4000,VORANGE,VBLUE);`
+
+    ibleds.createBreath(500,4000,VORANGE,VBLUE);
 
 ## Runner
 Sends a single LED around the perimeter in either direction.
@@ -45,7 +49,8 @@ taillength: int
 direction: bool  
 
 Example:
-`ibleds.createRunner(GREEN,800,1000*60*2,0,CLOCKWISE);`
+
+    ibleds.createRunner(GREEN,800,1000*60*2,0,CLOCKWISE);
 
 ## Quad
 Splits the LEDs into controllable quadrants with one blank LED separating each.
