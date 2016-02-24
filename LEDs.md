@@ -2,7 +2,8 @@
 
 Before setup()
 
-    `OBLED ibleds;`
+    #include "SLLED.h"
+    `SLLED ibleds;`
 
 Inside setup()
 
