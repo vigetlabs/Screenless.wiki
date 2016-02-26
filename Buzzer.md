@@ -7,9 +7,10 @@ Include the ScreenlessBuzzer.h library and create an instance. Run these before 
     #include "ScreenlessBuzzer.h"
     ScreenlessBuzzer  screenlessBuzzer;
 
-This must be run as often as possible
+These must be run as often as possible
 
     screenlessBuzzer.updateState();
+    screenlessBuzzer.show();
 
 For Example:
 
@@ -26,6 +27,8 @@ For Example:
         if (screenlessButton.wasReleased(0)) {
             screenlessBuzzer.createSong("G6,8,D6,8,C6,8,E6,4,G5,4,E5,4");
         }
+
+        screenlessBuzzer.show();
     }
 
 ## Structuring a song
