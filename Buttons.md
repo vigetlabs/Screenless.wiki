@@ -54,7 +54,7 @@ Example:
 ## wasHeld(int button)
 [[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Screenless_CickHold.gif]]
 
-Checks for a button hold
+Checks for a 1 second long button hold
 
 Function signature: `bool wasHeld(int button)`
 
