@@ -11,9 +11,10 @@ Run the initialize method in setup()
 
     screenlessLed.initialize();
 
-This must be run as often as possible
+These must be run as often as possible
 
     screenlessLed.updateState();
+    screenlessLed.show();
 
 For Example:
 
@@ -30,6 +31,8 @@ For Example:
         if (screenlessButton.wasReleased(0)) {
             screenlessLed.createRunner(0x3e96b7,1000,4000,CLOCKWISE);
         }
+
+        screenlessLed.show();
     }
 
 ## createFade(...)
