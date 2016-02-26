@@ -7,7 +7,7 @@ Include the ScreenlessBuzzer.h library and create an instance. Run these before 
     #include "ScreenlessBuzzer.h"
     ScreenlessBuzzer  screenlessBuzzer;
 
-This library follows [determine/show state architecture](https://viget.com/extend/organizing-large-arduino-code-bases#state-display), so this must be run as often as possible
+This must be run as often as possible
 
     screenlessBuzzer.updateState();
 
@@ -21,15 +21,10 @@ For Example:
     }
 
     void loop() {
-        determineState();
-        displayState();
-    }
-
-    void determineState() {
         screenlessBuzzer.updateState();
 
         if (screenlessButton.wasReleased(0)) {
-            ibbuzzer.createSong("G6,8,D6,8,C6,8,E6,4,G5,4,E5,4");
+            screenlessBuzzer.createSong("G6,8,D6,8,C6,8,E6,4,G5,4,E5,4");
         }
     }
 
