@@ -73,6 +73,8 @@ Example:
     }
 
 ## createQuad(...)
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Screenless_LedQuad.JPG]]
+
 Splits the LEDs into controllable quadrants with one blank LED separating each.
 
 Function signature: `createQuad(int data[4], int pace)`
