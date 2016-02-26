@@ -47,6 +47,8 @@ Example:
     }
 
 ## createBreath(...)
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Screenless_Breath.gif]]
+
 Repeatedly fades between two colors before fading to a final color.
 
 Function signature: `createBreath(int cycleLength, int duration, uint32_t sColor, uint32_t fColor, uint32_t fadeToColor = BLANK)`
@@ -58,6 +60,8 @@ Example:
     }
 
 ## createRunner(...)
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Screenless_Runner.gif]]
+
 Sends a single LED around the perimeter in either direction.
 
 Function signature: `createBreath(int cycleLength, int duration, uint32_t sColor, uint32_t fColor, uint32_t fadeToColor = BLANK)`
