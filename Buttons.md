@@ -11,7 +11,7 @@ Run the initialize method in setup()
 
     screenlessButton.initialize();
 
-This library follows [determine/show state architecture](https://viget.com/extend/organizing-large-arduino-code-bases#state-display), so this must be run as often as possible
+This must be run as often as possible
 
     screenlessButton.updateState();
 
@@ -25,11 +25,6 @@ For Example:
     }
 
     void loop() {
-        determineState();
-        displayState();
-    }
-
-    void determineState() {
         screenlessButton.updateState();
 
         if (screenlessButton.wasReleased(0)) {
