@@ -73,7 +73,7 @@ Example:
     }
 
 ## createQuad(...)
-[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Screenless_LedQuad.JPG]]
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/Screenless_LedQuad.png]]
 
 Splits the LEDs into controllable quadrants with one blank LED separating each.
 
