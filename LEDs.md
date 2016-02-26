@@ -1,78 +1,83 @@
-## LED SETUP
+This library provides a number of basic LED effects.
 
-Before setup()
+# LED SETUP
 
-    #include "SLLED.h"
-    OBLED ibleds;
+Include the ScreenlessLed.h library and create an instance. Run these before setup () 
 
-Inside setup()
+    #include "ScreenlessLed.h"
+    ScreenlessLed  screenlessLed;
 
-    ibleds.initialize();
+Run the initialize method in setup()
 
-Inside determineState()
+    screenlessLed.initialize();
 
-    ibleds.updateState();
+This must be run as often as possible
 
-Inside displayState()
+    screenlessLed.updateState();
 
-    ibleds.show();
+For Example:
 
-## Fade
+    #include "ScreenlessLed.h"
+    ScreenlessLed  screenlessLed;
+
+    void setup() {
+        screenlessLed.initialize();
+    }
+
+    void loop() {
+        screenlessLed.updateState();
+
+        if (screenlessButton.wasReleased(0)) {
+            screenlessLed.createRunner(0x3e96b7,1000,4000,CLOCKWISE);
+        }
+    }
+
+## createFade(...)
 Fades from one color to another color.
 
-`createFade(int duration, uint32_t sColor, uint32_t fColor)`
-
-duration: int  
-startColor: uint32_t color hex  
-finishColor: uint32_t color hex  
+Function signature: `createFade(int duration, uint32_t sColor, uint32_t fColor)`
 
 Example:
 
-    ibleds.createFade(duration,0x3e96b7,0xe3773e)
+    if (screenlessButton.wasReleased(0)) {
+        screenlessLed.createFade(4000,0x3e96b7,0xe3773e);
+    }
 
-
-## Breath
+## createBreath(...)
 Repeatedly fades between two colors before fading to a final color.
 
-`createBreath(int cycleLength, int duration, uint32_t sColor, uint32_t fColor, uint32_t fadeToColor)`
-
-cycleLength: int  //should divide evenly into duration  
-duration: int  
-startColor: uint32_t color hex  
-finishColor: uint32_t color hex  
-fadeToColor: uint32_t color hex  
+Function signature: `createBreath(int cycleLength, int duration, uint32_t sColor, uint32_t fColor, uint32_t fadeToColor = BLANK)`
 
 Example:
 
-    ibleds.createBreath(500,4000,0x3e96b7,0xe3773e);
+    if (screenlessButton.wasReleased(0)) {
+        screenlessLed.createBreath(2000,8000,0x3e96b7,0xe3773e);
+    }
 
-## Runner
+## createRunner(...)
 Sends a single LED around the perimeter in either direction.
 
-`createRunner(uint32_t color, int speed, int duration, bool direction)`
-
-color: uint32_t color hex  
-speed: int  
-duration: int  
-direction: bool  
+Function signature: `createBreath(int cycleLength, int duration, uint32_t sColor, uint32_t fColor, uint32_t fadeToColor = BLANK)`
 
 Example:
 
-    ibleds.createRunner(0x3e96b7,800,1000*60*2,CLOCKWISE);
+    if (screenlessButton.wasReleased(0)) {
+        screenlessLed.createRunner(0x3e96b7,1000,4000,CLOCKWISE);
+    }
 
-## Quad
+## createQuad(...)
 Splits the LEDs into controllable quadrants with one blank LED separating each.
 
-`createQuad(int data[4], int pace)`
-
-1. array: int array[4] 
-2. pace: int
+Function signature: `createQuad(int data[4], int pace)`
 
 Set the color of each quadrant by passing createQuad() an int array with four elements. Each element should have one of these values:  
-0 = BLANK, 1 = GREEN, 2 = RED, 3 = YELLOW, 4 = RED_BLUE  
-Rotating the quad is handled within the `createQuad` method.
+0 = BLANK, 1 = GREEN, 2 = RED, 3 = YELLOW, 4 = RED_BLUE
 
-Example:  
+Example:
 
-    int newReservationQuad[] {1,1,0,0};
-    ibleds.createQuad(newReservationQuad,6000);
+    if (screenlessButton.wasReleased(0)) {
+        int newQuad[] {1,1,0,0};
+        screenlessLed.createQuad(newQuad,6000);
+    }
+
+Also, rotating the quad is possible by modifying the `void ScreenlessLed::createQuad(int data[4], int pace)` method.
