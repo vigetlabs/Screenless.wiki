@@ -63,6 +63,6 @@ Any USB cable worth its salt will have extra wires (these are the data lines). T
 
 Bring the PCB and top together by firmly pressing the PCB into the top. It should press in relatively easy, but will take some work to get out. Be certain everything is fitting at this point and the orientation of components are correct. You don’t want to go backwards now.
 
-[gif of thing clicking]
+[[https://github.com/vigetlabs/Screenless/blob/master/hardware/Images/grabadot.gif]]
 
 Give it a few glorious clicks -- you’re done!
