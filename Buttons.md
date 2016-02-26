@@ -48,7 +48,7 @@ Buttons are numbered as follows:
 ## wasClicked(int button)
 Checks for a button press.
 
-Of type: `bool wasReleased(int button)`
+Function signature: `bool wasReleased(int button)`
 
 Example:
 
@@ -59,7 +59,7 @@ Example:
 ## wasHeld(int button)
 Checks for a button hold
 
-Of type: `bool wasHeld(int button)`
+Function signature: `bool wasHeld(int button)`
 
 Example:
 
@@ -70,7 +70,7 @@ Example:
 ## hasSequence(string sequence)
 Check the 'click' *buffer* for a click sequence.
 
-Of type: `bool hasSequence(string sequence)`
+Function signature: `bool hasSequence(string sequence)`
 
 Example:
 
