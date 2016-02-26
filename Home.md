@@ -4,8 +4,8 @@ Screenless is a mug-sized alternative user interface (AUI) for rapidly prototypi
 Made at [Viget](www.viget.com).   
 
 ## Basic Setup
-1. The Screenless library is setup to work with Particle Dev. Follow [these instructions](https://www.particle.io/dev) to get started.
-2. Review the [example sketch](https://github.com/vigetlabs/Screenless/blob/master/screenless-example.ino) and [API](https://github.com/vigetlabs/Screenless/wiki/LEDs) to better understand [determine/display](https://viget.com/extend/organizing-large-arduino-code-bases#state-display) state architecture. 
+1. This repository is already setup to work with Particle Dev. Follow [these instructions](https://www.particle.io/dev) to get started.
+2. Review the [example sketch](https://github.com/vigetlabs/Screenless/blob/master/screenless-example.ino) and [API](https://github.com/vigetlabs/Screenless/wiki/LEDs) to better understand our [determine/display](https://viget.com/extend/organizing-large-arduino-code-bases#state-display) state architecture for IoT.
 3. Finally, [assemble](https://github.com/vigetlabs/Screenless/wiki/Assembly) a button yourself.
 
 Make some cool stuff and share it @Viget!
