@@ -1,28 +1,49 @@
+This library provides for the detection of button clicks and holds.
+
 ## BUZZER SETUP
 
-Before setup()
+Include the ScreenlessBuzzer.h library and create an instance. Run these before setup () 
 
-    #include "SLbuzzer.h"
-    SLbuzzer  ibbuzzer;
+    #include "ScreenlessBuzzer.h"
+    ScreenlessBuzzer  screenlessBuzzer;
 
-Inside setup()
+This library follows [determine/show state architecture](https://viget.com/extend/organizing-large-arduino-code-bases#state-display), so this must be run as often as possible
 
-    ibleds.initialize();
+    screenlessBuzzer.updateState();
 
-Inside determineState()
+For Example:
 
-    ibbuzzer.updateState();
+    #include "ScreenlessBuzzer.h"
+    ScreenlessBuzzer  screenlessBuzzer;
 
-Inside displayState()
+    void setup() {
+        // nothing to initialize
+    }
 
-    ibbuzzer.show();
+    void loop() {
+        determineState();
+        displayState();
+    }
 
-## Song
-Create a song with the buzzer
+    void determineState() {
+        screenlessBuzzer.updateState();
 
-`createSong(String song)`
+        if (screenlessButton.wasReleased(0)) {
+            ibbuzzer.createSong("G6,8,D6,8,C6,8,E6,4,G5,4,E5,4");
+        }
+    }
 
-Structure your songs by separating notes and note lengths (4, or 8th notes) with a comma.
+## Structuring a song
+Structure songs by separating notes and note lengths (4, or 8th notes) with a comma. 
+
+Example: 'G6,8,D6,8'
+
+Where G6 = note, 8 = length, D6 = note, 8 = length
+
+## createSong(String song)
+Create a song with the buzzer.
+
+Function signature: `void createSong(String song)`
 
 Example:
 
