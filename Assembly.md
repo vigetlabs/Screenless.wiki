@@ -29,11 +29,7 @@ Finding translucent plastic might be difficult. We recommend the clear [t-glase 
 
 A snug fit is desirable between the buttons and base part. Adjust the [bottom 3D model](https://s3.amazonaws.com/vigesharing-is-vigecaring/jsinichko/4109untig.jpg) as necessary with Fusion 360 or your slicer utility. In Fusion 360 you can adjust the “[ButtonGripGap](https://s3.amazonaws.com/vigesharing-is-vigecaring/jsinichko/0609ub7qw.jpg)” user parameter.
 
-[GIF OF ASSEMBLY]
-
 Test fit with all four buttons. All four buttons should be very easy to click. When the base is over/undersized the buttons may be slightly tweaked and difficult to click. All 3D printers are unique and introduce their own variances. Simply adjust as needed and try again.
-
-[PHOTO OF TOP testing fit]
 
 Now test fit the top to the base. Adjust the [top 3D model](https://s3.amazonaws.com/vigesharing-is-vigecaring/jsinichko/5809n0m2x.jpg) as needed with Fusion 360 or your slicer utility. Fusion 360 user parameter: “TopGapPCB”
 
